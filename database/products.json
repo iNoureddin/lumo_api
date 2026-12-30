@@ -1,0 +1,98 @@
+[
+  {
+    "id": "blazer",
+    "name": "The Studio Blazer",
+    "category": "Clothes",
+    "color": "Sand",
+    "price": 89,
+    "rating": 4.8,
+    "description": "A relaxed, softly structured blazer in a breathable linen blend with a single-button front and tailored lapels.",
+    "old": 119,
+    "stock": 50,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  },
+  {
+    "id": "shoe",
+    "name": "Court Low Sneaker",
+    "category": "Shoes",
+    "color": "Chalk",
+    "price": 72,
+    "rating": 4.7,
+    "description": "A low-profile leather sneaker with a soft suede heel and a gum sole.",
+    "old": 90,
+    "stock": 50,
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ]
+  },
+  {
+    "id": "bag",
+    "name": "Crescent Shoulder Bag",
+    "category": "Bags",
+    "color": "Chestnut",
+    "price": 64,
+    "rating": 4.9,
+    "description": "A smooth leather shoulder bag finished with a curved silhouette and gold hardware.",
+    "old": 0,
+    "stock": 50,
+    "sizes": [
+      "One size"
+    ]
+  },
+  {
+    "id": "watch",
+    "name": "Ora Mini Watch",
+    "category": "Watches",
+    "color": "Gold",
+    "price": 96,
+    "rating": 4.8,
+    "description": "A slim gold-tone bracelet watch with a rectangular face.",
+    "old": 0,
+    "stock": 0,
+    "sizes": [
+      "One size"
+    ]
+  },
+  {
+    "id": "glasses",
+    "name": "Forma Sunglasses",
+    "category": "Accessories",
+    "color": "Onyx",
+    "price": 38,
+    "rating": 4.6,
+    "description": "Rectangular acetate frames with tinted lenses.",
+    "old": 0,
+    "stock": 50,
+    "sizes": [
+      "One size"
+    ]
+  },
+  {
+    "id": "tee",
+    "name": "Everyday Cotton Tee",
+    "category": "Clothes",
+    "color": "Ivory",
+    "price": 32,
+    "rating": 4.7,
+    "description": "A heavyweight cotton crewneck with a relaxed fit.",
+    "old": 0,
+    "stock": 50,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
+  }
+]
